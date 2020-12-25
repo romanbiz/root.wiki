@@ -1,4 +1,4 @@
-@bot.message_handler(commands=["start"])
+````@bot.message_handler(commands=["start"])
 def inline(message):
 	key = types.InlineKeyboardMarkup()
 	but_1 = types.InlineKeyboardButton(text="NumberOne", callback_data="NumberOne")
@@ -19,4 +19,4 @@ def inline(c):
 		but_2 = types.InlineKeyboardButton(text="NumberTwo", callback_data="NumberTwo")
 		but_3 = types.InlineKeyboardButton(text="NumberTree", callback_data="NumberTree")
 		key.add(but_1, but_2, but_3)
-		bot.send_message(c.message.chat.id, 'Это кнопка 3', reply_markup=key)
+		bot.send_message(c.message.chat.id, 'Это кнопка 3', reply_markup=key)``
