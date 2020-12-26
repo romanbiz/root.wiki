@@ -1,0 +1,19 @@
+```PS C:\Users\Administrator\Downloads\python> & C:/Users/Administrator/AppData/Local/Programs/Python/Python37/python.exe c:/Users/Administrator/Downloads/python/stockfish1.py
+Traceback (most recent call last):
+  File "c:/Users/Administrator/Downloads/python/stockfish1.py", line 3, in <module>
+    stockfish = Stockfish(r"\Users\Administrator\Downloads\stockfish_12_win_x64")
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\site-packages\stockfish\models.py", line 34, in __init__
+    path, universal_newlines=True, stdin=subprocess.PIPE, stdout=subprocess.PIPE
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\subprocess.py", line
+775, in __init__
+    restore_signals, start_new_session)
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\subprocess.py", line
+1178, in _execute_child
+    startupinfo)
+PermissionError: [WinError 5] Отказано в доступе
+Exception ignored in: <function Stockfish.__del__ at 0x000001ADAC43F7B8>
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python37\lib\site-packages\stockfish\models.py", line 270, in __del__
+    self.stockfish.kill()
+AttributeError: 'Stockfish' object has no attribute 'stockfish'
+PS C:\Users\Administrator\Downloads\python>`
